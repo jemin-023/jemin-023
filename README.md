@@ -68,6 +68,7 @@
 |--------|-------------|-------------|
 | WebForge Hackathon 2026 | Manipal University Jaipur | 🥉 3rd Place |
 | Neural Nexus AI/ML/DL Competition | COEP, MindSpark 2026  | 4th Place |
+| Solar Filament Segmentation Challenge 202 | Earth-Space AI Research (ESAIR) Lab  | Top ~5% |
 | Perceptron Hackathon | IIT Bombay, Techfest  | Finalist |
 | Biothon 2026 [India's Biggest biology hackathon] | Marwadi University  | Finalist |
 
