@@ -43,15 +43,17 @@
   <img src="assets/pandas.svg" width="48" height="48" alt="Pandas" />
   <img src="assets/polars.svg" width="48" height="48" alt="Polars" />
   <img src="assets/numpy.svg" width="48" height="48" alt="NumPy" />
+  <img src="assets/matplotlib.svg" width="48" height="48" alt="Matplotlib" />
+  <img src="assets/seaborn.svg" width="48" height="48" alt="Seaborn" />
   <img src="assets/CuPy.svg" width="48" height="48" alt="CuPy" />
 </p>
-<sub>Matplotlib · Seaborn</sub>
 
 
 ### 🧠 AI & ML
-![AI & ML](https://skillicons.dev/icons?i=pytorch,opencv)
-
-<sub>JAX</sub>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+  <img src="assets/jax.png" height="48" alt="JAX" />
+</p>
 
 ### 🖥️ Operating Systems
 ![Operating Systems](https://skillicons.dev/icons?i=windows,mint,ubuntu,arch)
