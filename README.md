@@ -27,38 +27,44 @@
 </div>
 
 ## Connect with me
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=kaggle)](https://www.kaggle.com/jeminm)
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=linkedin)](https://www.linkedin.com/in/jemin-morabiya-339852368)
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=leetcode)](https://leetcode.com/u/C76gNljs1T/)
+<a href="https://www.kaggle.com/jeminm"><img src="assets/kaggle.svg" width="48" height="48" alt="Kaggle" /></a>
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/jemin-morabiya-339852368)
+<a href="https://leetcode.com/u/C76gNljs1T/"><img src="assets/leetcode.svg" width="48" height="48" alt="LeetCode" /></a>
 
 
 
 ## 🛠️ Skills
 
 ### 💻 Languages
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python,bash)
+![Languages](https://skillicons.dev/icons?i=c,cpp,python,bash)
 
 ### 📊 Data Science
 <p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas,polars,matplotlib,seaborn,numpy" />
+  <img src="assets/pandas.svg" width="48" height="48" alt="Pandas" />
+  <img src="assets/polars.svg" width="48" height="48" alt="Polars" />
+  <img src="assets/numpy.svg" width="48" height="48" alt="NumPy" />
   <img src="assets/CuPy.svg" width="48" height="48" alt="CuPy" />
 </p>
+<sub>Matplotlib · Seaborn</sub>
 
 
 ### 🧠 AI & ML
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=pytorch,jax,opencv)
+![AI & ML](https://skillicons.dev/icons?i=pytorch,opencv)
+
+<sub>JAX</sub>
 
 ### 🖥️ Operating Systems
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=windows,mint,ubuntu,arch)
+![Operating Systems](https://skillicons.dev/icons?i=windows,mint,ubuntu,arch)
 
 ### ⚙️ Tools & Others
 <p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=arduino,git,github,n8n,docker,obsidian" />
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,docker,obsidian" />
+  <img src="assets/n8n.svg" width="48" height="48" alt="n8n" />
   <img src="assets/esp32_logo.svg" width="48" height="48" alt="ESP32" />
 </p>
 
 ### 📚 Currently Learning
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=rust,raspberrypi)
+![Currently Learning](https://skillicons.dev/icons?i=rust,raspberrypi)
 
 ---
 
